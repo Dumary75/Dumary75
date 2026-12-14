@@ -3,8 +3,6 @@
   <img src="https://www.gitskins.com/api/section/metro-map?username=dumary75&mode=dark&v=2026-11-11" width="100%" alt="Samir's repositories as a metro map, one line per language" />
 </picture></a>
 
-<sub>Every line is a language I write; every stop is one of my projects.</sub>
-
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=dumary75&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/metro-about?username=dumary75&mode=dark&v=2026-11-11" width="100%" alt="About Samir: Fullstack Developer" />
@@ -25,4 +23,4 @@
 
 <a href="https://github.com/dumary75">GitHub</a>
 
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=dumary75">GitSkins</a></sub>
+<sub> made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=dumary75">GitSkins</a></sub>
