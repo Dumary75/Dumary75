@@ -9,7 +9,7 @@
 </picture>
 
 <a href="https://github.com/Dumary75/couchingtv"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=dumary75&i=0&r=couchingtv&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=dumary75&i=0&r=couchingtv&mode=dark&v=2026-11-11" width="49%" alt="couchingtv: My Netflix Clone –&gt; UI/UX Recreation with Next.js &amp; TypeScript" /></picture></a> <a href="https://github.com/Dumary75/Study"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=dumary75&i=1&r=Study&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=dumary75&i=1&r=Study&mode=dark&v=2026-11-11" width="49%" alt="Study: This simply shows when I'm active while studying" /></picture></a>
-<a href="https://github.com/Dumary75/Vanilla_Project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=dumary75&i=2&r=Vanilla_Project&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=dumary75&i=2&r=Vanilla_Project&mode=dark&v=2026-11-11" width="49%" alt="Vanilla_Project: This is just my vanilla CSS / JS Project!" /></picture></a>
+
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=dumary75&mode=light&v=2026-11-11" />
